@@ -1,0 +1,112 @@
+{
+  "type": "FeatureCollection",
+  "name": "Jodhpur_Approximate_Localities",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sardarpura",
+        "boundary_type": "Approximate locality study region",
+        "description": "Central commercial and residential hub around Sardarpura & Jalori Gate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.000, 26.265],
+            [73.025, 26.265],
+            [73.025, 26.288],
+            [73.000, 26.288],
+            [73.000, 26.265]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ratanada",
+        "boundary_type": "Approximate locality study region",
+        "description": "South-central residential, educational and airport-adjacent zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.025, 26.250],
+            [73.058, 26.250],
+            [73.058, 26.280],
+            [73.025, 26.280],
+            [73.025, 26.250]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mandore",
+        "boundary_type": "Approximate locality study region",
+        "description": "Northern heritage, gardens and expanding residential zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.020, 26.325],
+            [73.055, 26.325],
+            [73.055, 26.355],
+            [73.020, 26.355],
+            [73.020, 26.325]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Basni",
+        "boundary_type": "Approximate locality study region",
+        "description": "Southern industrial and institutional corridor (RIICO / AIIMS area)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [72.990, 26.198],
+            [73.035, 26.198],
+            [73.035, 26.235],
+            [72.990, 26.235],
+            [72.990, 26.198]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chopasni",
+        "boundary_type": "Approximate locality study region",
+        "description": "Western residential and peri-urban zone (Chopasni Housing Board / Pratap Nagar)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [72.950, 26.255],
+            [72.990, 26.255],
+            [72.990, 26.290],
+            [72.950, 26.290],
+            [72.950, 26.255]
+          ]
+        ]
+      }
+    }
+  ]
+}

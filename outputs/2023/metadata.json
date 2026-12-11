@@ -1,0 +1,41 @@
+{
+  "period_key": "2023",
+  "label": "2023 (Oct\u2013Dec)",
+  "dataset": "COPERNICUS/S2_SR_HARMONIZED",
+  "requested_start_date": "2023-10-01",
+  "requested_end_date": "2023-12-31",
+  "actual_observation_dates": [
+    "2023-10-04",
+    "2023-10-09",
+    "2023-10-14",
+    "2023-10-19",
+    "2023-10-24",
+    "2023-10-29",
+    "2023-11-03",
+    "2023-11-18",
+    "2023-11-23",
+    "2023-11-28",
+    "2023-12-08",
+    "2023-12-13",
+    "2023-12-18",
+    "2023-12-23",
+    "2023-12-28"
+  ],
+  "earliest_scene_date": "2023-10-04",
+  "latest_scene_date": "2023-12-28",
+  "scene_count": 60,
+  "max_cloud_pct_filter": 20,
+  "crs": "EPSG:32643",
+  "resolution_metres": 20,
+  "width": 826,
+  "height": 942,
+  "bands": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "B12"
+  ],
+  "note": "Median composite of cloud-masked Sentinel-2 SR scenes (not live/real-time imagery)."
+}

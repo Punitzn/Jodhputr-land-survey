@@ -1,0 +1,121 @@
+{
+  "model_type": "RandomForestClassifier",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 20,
+    "random_state": 42,
+    "n_jobs": -1,
+    "class_weight": "balanced"
+  },
+  "feature_names": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "B12",
+    "NDVI",
+    "NDBI",
+    "NDWI"
+  ],
+  "class_names": {
+    "0": "Built-up",
+    "1": "Vegetation",
+    "2": "Barren land",
+    "3": "Water"
+  },
+  "training_periods": [
+    "2020",
+    "2023",
+    "latest"
+  ],
+  "split_strategy": "Spatial block split (25x25 pixel / 500m x 500m blocks, ~80% train / ~20% test)",
+  "training_samples": 21346,
+  "testing_samples": 5592,
+  "train_class_distribution": {
+    "Built-up": 7200,
+    "Vegetation": 7200,
+    "Barren land": 140,
+    "Water": 6806
+  },
+  "test_class_distribution": {
+    "Built-up": 1800,
+    "Vegetation": 1800,
+    "Barren land": 192,
+    "Water": 1800
+  },
+  "accuracy": 0.8766,
+  "precision_weighted": 0.8837,
+  "recall_weighted": 0.8766,
+  "f1_weighted": 0.8659,
+  "per_class_metrics": {
+    "Built-up": {
+      "precision": 0.8925,
+      "recall": 0.8167,
+      "f1_score": 0.8529,
+      "support": 1800
+    },
+    "Vegetation": {
+      "precision": 0.765,
+      "recall": 0.9094,
+      "f1_score": 0.831,
+      "support": 1800
+    },
+    "Barren land": {
+      "precision": 0.8667,
+      "recall": 0.0677,
+      "f1_score": 0.1256,
+      "support": 192
+    },
+    "Water": {
+      "precision": 0.9955,
+      "recall": 0.99,
+      "f1_score": 0.9928,
+      "support": 1800
+    }
+  },
+  "confusion_matrix": [
+    [
+      1470,
+      322,
+      2,
+      6
+    ],
+    [
+      161,
+      1637,
+      0,
+      2
+    ],
+    [
+      1,
+      178,
+      13,
+      0
+    ],
+    [
+      15,
+      3,
+      0,
+      1782
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "Built-up",
+    "Vegetation",
+    "Barren land",
+    "Water"
+  ],
+  "feature_importance": {
+    "B2": 0.098325,
+    "B3": 0.064949,
+    "B4": 0.188651,
+    "B8": 0.12749,
+    "B11": 0.171018,
+    "B12": 0.083869,
+    "NDVI": 0.094251,
+    "NDBI": 0.050628,
+    "NDWI": 0.120818
+  },
+  "reference_label_note": "Evaluated against Google Dynamic World (GOOGLE/DYNAMICWORLD/V1) reference labels (confidence >= 0.70). These are model-generated reference labels, not independently verified field ground truth."
+}

@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large Satellite Rasters & Intermediate Data (keep boundaries, ignore heavy GeoTIFFs)
+data/raw/*.tif
+data/processed/*.tif
+data/training/*.tif
+data/training/*.parquet
+data/training/*.csv
+data/training/*.npz
+outputs/*/*.tif
+outputs/*/*.png
+
+# Trained binary model (reproducible via run_pipeline.py)
+models/*.joblib
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+.env
+*.log
